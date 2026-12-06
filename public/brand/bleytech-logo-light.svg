@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64">
+  <g transform="translate(8 8)">
+    <rect width="48" height="48" rx="12" fill="#0B1122"/>
+    <path d="M16 11.2V36.8" stroke="#fff" stroke-width="4.4" stroke-linecap="round"/>
+    <rect x="21.2" y="10" width="13" height="13" rx="2.5" fill="#2F5BF5"/>
+    <rect x="21.2" y="25" width="13" height="13" rx="2.5" fill="#22C3E6"/>
+  </g>
+  <text x="72" y="43" font-family="'Space Grotesk', 'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" letter-spacing="-0.5" fill="#0E1426">Bley<tspan fill="#2F5BF5">Tech</tspan></text>
+</svg>
